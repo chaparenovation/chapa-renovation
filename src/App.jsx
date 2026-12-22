@@ -630,7 +630,7 @@ function Contact({ t }) {
         </svg>
       ),
       label: t.contact.info.phone_label,
-      value: '+33 1 00 00 00 00',
+      value: '06 67 66 66 64 / 07 71 13 02 92',
     },
     {
       icon: (
@@ -640,7 +640,7 @@ function Contact({ t }) {
         </svg>
       ),
       label: t.contact.info.email_label,
-      value: 'contact@chaparenovation.fr',
+      value: 'chaparenovation@gmail.com',
     },
     {
       icon: (
@@ -895,7 +895,7 @@ function FloatingCTA({ t }) {
 
       <a
         id="floating-call-btn"
-        href="tel:+33100000000"
+        href="tel:+33667666664"
         aria-label={t.cta_call}
         className="floating-cta"
         onMouseEnter={() => setShowLabel(true)}

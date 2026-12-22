@@ -104,7 +104,7 @@ export const content = {
     },
     footer: {
       tagline: "L'excellence familiale à Paris depuis 2004.",
-      rights: '© 2024 CHAPA RÉNOVATION · Tous droits réservés · Paris, France',
+      rights: '© 2026 CHAPA RÉNOVATION · Tous droits réservés · 12 rue des moines, 78000 Versailles · SIRET 10334410700018',
     },
     cta_call: 'Appeler maintenant',
   },
@@ -210,7 +210,7 @@ export const content = {
     },
     footer: {
       tagline: 'Family artisanal excellence in Paris since 2004.',
-      rights: '© 2024 CHAPA RÉNOVATION · All rights reserved · Paris, France',
+      rights: '© 2026 CHAPA RÉNOVATION · All rights reserved · 12 rue des moines, 78000 Versailles · SIRET 10334410700018',
     },
     cta_call: 'Call now',
   },
@@ -316,7 +316,7 @@ export const content = {
     },
     footer: {
       tagline: 'Excelencia familiar en París desde 2004.',
-      rights: '© 2024 CHAPA RÉNOVATION · Todos los derechos reservados · París, Francia',
+      rights: '© 2026 CHAPA RÉNOVATION · Todos los derechos reservados · 12 rue des moines, 78000 Versailles · SIRET 10334410700018',
     },
     cta_call: 'Llamar ahora',
   },
