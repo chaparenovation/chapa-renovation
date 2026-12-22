@@ -73,13 +73,11 @@ function Header({ lang, setLang, t }) {
       <div className="max-w-7xl mx-auto px-6 lg:px-12 h-16 lg:h-20 flex items-center justify-between">
         {/* Logo */}
         <a href="#" className="flex items-center gap-3 group">
-          <div className="w-8 h-8 border border-gold-500 flex items-center justify-center transition-all duration-300 group-hover:bg-gold-500">
-            <span className="text-gold-500 group-hover:text-obsidian-950 font-display font-black text-xs transition-colors duration-300">CR</span>
-          </div>
-          <div className="hidden sm:block">
-            <p className="font-display font-bold text-sm tracking-widest text-white uppercase leading-none">Chapa</p>
-            <p className="font-mono text-[9px] tracking-[0.3em] text-gold-500 uppercase leading-none mt-0.5">Rénovation</p>
-          </div>
+          <img
+            src="/logo-gold.png"
+            alt="Chapa Rénovation"
+            className="h-11 sm:h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+          />
         </a>
 
         {/* Desktop Nav */}
@@ -215,51 +213,73 @@ function Hero({ t }) {
         </p>
       </div>
 
-      {/* Content */}
-      <motion.div style={{ y, opacity }} className="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 pt-24 pb-12">
-        <motion.div variants={fadeUp} custom={0}>
-          <p className="section-label mb-8">{t.hero.label}</p>
-        </motion.div>
+      {/* Content — Split Hero */}
+      <motion.div style={{ y, opacity }} className="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 pt-24 pb-12 w-full">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div className="lg:col-span-7">
+            <motion.div variants={fadeUp} custom={0}>
+              <p className="section-label mb-8">{t.hero.label}</p>
+            </motion.div>
 
-        <motion.div variants={fadeUp} custom={1} className="mb-6">
-          <h1 className="font-display font-black leading-[0.9] tracking-tight">
-            <span className="block text-5xl sm:text-6xl lg:text-7xl xl:text-8xl text-white/90">
-              {t.hero.title.split('\n')[0]}
-            </span>
-            <span className="block text-5xl sm:text-6xl lg:text-7xl xl:text-8xl text-white/90 mt-1">
-              {t.hero.title.split('\n')[1]}
-            </span>
-            <span className="block text-gold-gradient text-6xl sm:text-7xl lg:text-8xl xl:text-9xl mt-2">
-              {t.hero.years}
-            </span>
-          </h1>
-        </motion.div>
+            <motion.div variants={fadeUp} custom={1} className="mb-6">
+              <h1 className="font-display font-black leading-[0.9] tracking-tight">
+                <span className="block text-5xl sm:text-6xl lg:text-7xl xl:text-8xl text-white/90">
+                  {t.hero.title.split('\n')[0]}
+                </span>
+                <span className="block text-5xl sm:text-6xl lg:text-7xl xl:text-8xl text-white/90 mt-1">
+                  {t.hero.title.split('\n')[1]}
+                </span>
+                <span className="block text-gold-gradient text-6xl sm:text-7xl lg:text-8xl xl:text-9xl mt-2">
+                  {t.hero.years}
+                </span>
+              </h1>
+            </motion.div>
 
-        <motion.p
-          variants={fadeUp}
-          custom={2}
-          className="max-w-2xl text-obsidian-300 text-base lg:text-lg leading-relaxed mb-10 font-light"
-        >
-          {t.hero.subtitle}
-        </motion.p>
+            <motion.p
+              variants={fadeUp}
+              custom={2}
+              className="max-w-2xl text-obsidian-300 text-base lg:text-lg leading-relaxed mb-10 font-light"
+            >
+              {t.hero.subtitle}
+            </motion.p>
 
-        <motion.div variants={fadeUp} custom={3} className="flex flex-col sm:flex-row gap-4">
-          <a href="#contact" id="hero-cta-primary" className="btn-gold">
-            <span>{t.hero.cta_primary}</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="flex-shrink-0">
-              <path d="M5 12h14M12 5l7 7-7 7" />
-            </svg>
-          </a>
-          <a href="#galerie" id="hero-cta-secondary" className="btn-outline">
-            <span>{t.hero.cta_secondary}</span>
-          </a>
-        </motion.div>
+            <motion.div variants={fadeUp} custom={3} className="flex flex-col sm:flex-row gap-4">
+              <a href="#contact" id="hero-cta-primary" className="btn-gold">
+                <span>{t.hero.cta_primary}</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="flex-shrink-0">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="#galerie" id="hero-cta-secondary" className="btn-outline">
+                <span>{t.hero.cta_secondary}</span>
+              </a>
+            </motion.div>
 
-        {/* Badge */}
-        <motion.div variants={fadeUp} custom={4} className="mt-12 inline-flex items-center gap-2 border border-gold-500/20 px-4 py-2">
-          <div className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
-          <span className="font-mono text-[10px] tracking-[0.25em] text-gold-500/80 uppercase">{t.hero.badge}</span>
-        </motion.div>
+            {/* Badge */}
+            <motion.div variants={fadeUp} custom={4} className="mt-10 inline-flex items-center gap-2 border border-gold-500/20 px-4 py-2">
+              <div className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
+              <span className="font-mono text-[10px] tracking-[0.25em] text-gold-500/80 uppercase">{t.hero.badge}</span>
+            </motion.div>
+          </div>
+
+          {/* Right visual showcase card */}
+          <motion.div variants={fadeUp} custom={2} className="hidden lg:block lg:col-span-5">
+            <div className="relative p-2 border border-gold-500/30 bg-obsidian-900/60">
+              <div className="relative overflow-hidden aspect-[4/5]">
+                <img
+                  src="/gallery_cuisine.jpg"
+                  alt="Rénovation intérieure Chapa Rénovation Paris"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-obsidian-950 via-obsidian-950/20 to-transparent" />
+                <div className="absolute bottom-5 left-5 right-5 border border-gold-500/30 bg-obsidian-950/85 backdrop-blur-sm p-4">
+                  <p className="font-mono text-[10px] tracking-[0.25em] text-gold-500 uppercase mb-1">Paris &amp; Île-de-France</p>
+                  <p className="font-display font-bold text-white text-lg leading-snug">+800 chantiers · Devis gratuit sous 24h</p>
+                </div>
+              </div>
+            </div>
+          </motion.div>
+        </div>
       </motion.div>
 
       {/* Scroll indicator */}
@@ -481,7 +501,7 @@ function Expertise({ t }) {
                 { year: '2004', text: 'Fondation à Paris 11ème' },
                 { year: '2010', text: 'Certification RGE & Qualibat' },
                 { year: '2015', text: 'Intégration de la domotique KNX' },
-                { year: '2024', text: '20 ans · +800 chantiers réalisés' },
+                { year: '2026', text: '20+ ans · +800 chantiers réalisés' },
               ].map((item, i) => (
                 <div key={item.year} className="flex gap-4 mb-4 last:mb-0">
                   <div className="flex flex-col items-center">
@@ -609,17 +629,62 @@ function Gallery({ t }) {
 }
 
 // ══════════════════════════════════════
+//  COMPONENT — Testimonials Section
+// ══════════════════════════════════════
+function Testimonials({ t }) {
+  return (
+    <Section id="temoignages" className="py-24 max-w-7xl mx-auto px-6 lg:px-12 border-t border-gold-500/10">
+      <div className="mb-14">
+        <motion.p variants={fadeUp} className="section-label mb-4">{t.testimonials.label}</motion.p>
+        <motion.h2 variants={fadeUp} custom={1} className="font-display font-black text-3xl lg:text-5xl text-white leading-tight">
+          {t.testimonials.title}
+        </motion.h2>
+      </div>
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {t.testimonials.items.map((item, i) => (
+          <motion.div
+            key={item.author}
+            variants={fadeUp}
+            custom={i}
+            className="border border-gold-500/15 bg-obsidian-900/40 p-6 flex flex-col justify-between"
+          >
+            <div>
+              <div className="text-gold-500 text-sm tracking-widest mb-4">★★★★★</div>
+              <p className="text-obsidian-300 text-sm leading-relaxed mb-6">“{item.quote}”</p>
+            </div>
+            <div className="pt-4 border-t border-gold-500/10">
+              <p className="font-display font-bold text-white text-sm">{item.author}</p>
+              <p className="font-mono text-[10px] tracking-widest text-gold-500/70 uppercase mt-0.5">{item.location}</p>
+            </div>
+          </motion.div>
+        ))}
+      </div>
+    </Section>
+  );
+}
+
+// ══════════════════════════════════════
 //  COMPONENT — Contact Section
 // ══════════════════════════════════════
 function Contact({ t }) {
   const [formData, setFormData] = useState({ name: '', email: '', phone: '', service: '', message: '' });
   const [submitted, setSubmitted] = useState(false);
 
+  const buildSummaryText = () =>
+    `Demande de devis - Chapa Rénovation\nNom: ${formData.name}\nEmail: ${formData.email}\nTéléphone: ${formData.phone}\nService: ${formData.service}\nMessage: ${formData.message}`;
+
   const handleSubmit = (e) => {
     e.preventDefault();
+    const subject = encodeURIComponent(`Devis Chapa Rénovation — ${formData.name}`);
+    const body = encodeURIComponent(buildSummaryText());
+    window.location.href = `mailto:chaparenovation@gmail.com?subject=${subject}&body=${body}`;
     setSubmitted(true);
     setTimeout(() => setSubmitted(false), 4000);
-    setFormData({ name: '', email: '', phone: '', service: '', message: '' });
+  };
+
+  const handleWhatsAppSend = () => {
+    const text = encodeURIComponent(buildSummaryText());
+    window.open(`https://wa.me/33667666664?text=${text}`, '_blank', 'noopener,noreferrer');
   };
 
   const infoItems = [
@@ -777,19 +842,28 @@ function Contact({ t }) {
                       <span className="font-mono text-xs text-green-400 tracking-widest uppercase">Message envoyé avec succès</span>
                     </motion.div>
                   ) : (
-                    <motion.button
-                      key="submit"
-                      id="contact-submit"
-                      type="submit"
-                      className="btn-gold w-full justify-center py-4"
-                      whileTap={{ scale: 0.98 }}
-                    >
-                      <span>{t.contact.form.submit}</span>
-                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                        <line x1="22" y1="2" x2="11" y2="13" />
-                        <polygon points="22 2 15 22 11 13 2 9 22 2" />
-                      </svg>
-                    </motion.button>
+                    <div className="flex flex-col sm:flex-row gap-3">
+                      <motion.button
+                        key="submit"
+                        id="contact-submit"
+                        type="submit"
+                        className="btn-gold flex-1 justify-center py-4"
+                        whileTap={{ scale: 0.98 }}
+                      >
+                        <span>{t.contact.form.submit}</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                          <line x1="22" y1="2" x2="11" y2="13" />
+                          <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                        </svg>
+                      </motion.button>
+                      <button
+                        type="button"
+                        onClick={handleWhatsAppSend}
+                        className="btn-outline justify-center py-4 px-6 border-green-500/40 text-green-400 hover:bg-green-500/10"
+                      >
+                        <span>{t.cta_form_whatsapp}</span>
+                      </button>
+                    </div>
                   )}
                 </AnimatePresence>
               </motion.div>
@@ -837,24 +911,25 @@ function Contact({ t }) {
 //  COMPONENT — Footer
 // ══════════════════════════════════════
 function Footer({ t }) {
+  const [legalOpen, setLegalOpen] = useState(false);
+
   return (
     <footer className="border-t border-gold-500/10 bg-obsidian-950">
       <div className="max-w-7xl mx-auto px-6 lg:px-12 py-12">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           {/* Logo */}
-          <div className="flex items-center gap-3">
-            <div className="w-8 h-8 border border-gold-500/40 flex items-center justify-center">
-              <span className="text-gold-500/70 font-display font-black text-xs">CR</span>
-            </div>
-            <div>
-              <p className="font-display font-bold text-sm tracking-widest text-white/70 uppercase leading-none">Chapa Rénovation</p>
-              <p className="font-mono text-[9px] tracking-[0.25em] text-gold-500/50 uppercase mt-0.5">{t.footer.tagline}</p>
-            </div>
+          <div className="flex items-center gap-4">
+            <img
+              src="/logo-gold.png"
+              alt="Chapa Rénovation"
+              className="h-12 w-auto object-contain"
+            />
+            <p className="font-mono text-[9px] tracking-[0.25em] text-gold-500/60 uppercase hidden sm:block">{t.footer.tagline}</p>
           </div>
 
           {/* Nav links */}
-          <nav className="flex gap-6">
-            {['#services', '#expertise', '#galerie', '#contact'].map((href, i) => {
+          <nav className="flex flex-wrap items-center gap-6">
+            {['#services', '#expertise', '#galerie', '#contact'].map((href) => {
               const labels = { '#services': 'Services', '#expertise': 'Expertise', '#galerie': 'Galerie', '#contact': 'Contact' };
               return (
                 <a key={href} href={href} className="font-mono text-[9px] tracking-widest text-obsidian-500 hover:text-gold-500 uppercase transition-colors">
@@ -862,12 +937,46 @@ function Footer({ t }) {
                 </a>
               );
             })}
+            <button
+              type="button"
+              onClick={() => setLegalOpen(true)}
+              className="font-mono text-[9px] tracking-widest text-gold-500/70 hover:text-gold-500 uppercase transition-colors"
+            >
+              {t.footer.legal_btn}
+            </button>
           </nav>
         </div>
         <div className="mt-8 pt-6 border-t border-obsidian-800 text-center">
           <p className="font-mono text-[10px] tracking-widest text-obsidian-600 uppercase">{t.footer.rights}</p>
         </div>
       </div>
+
+      <AnimatePresence>
+        {legalOpen && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className="fixed inset-0 z-[1000] bg-black/80 flex items-center justify-center p-4"
+            onClick={() => setLegalOpen(false)}
+          >
+            <div
+              className="bg-obsidian-900 border border-gold-500/30 max-w-lg w-full p-6 text-sm text-obsidian-300 space-y-3"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="flex justify-between items-center border-b border-gold-500/15 pb-3">
+                <h3 className="font-display font-bold text-white text-lg">{t.footer.legal_btn}</h3>
+                <button type="button" onClick={() => setLegalOpen(false)} className="text-obsidian-400 hover:text-white">✕</button>
+              </div>
+              <p><strong className="text-white">CHAPA RÉNOVATION</strong></p>
+              <p>Siège social : 12 rue des moines, RDC, 78000 Versailles, France</p>
+              <p>SIRET : 10334410700018 · RCS Versailles</p>
+              <p>Téléphone : 06 67 66 66 64 / 07 71 13 02 92</p>
+              <p>Email : info@chaparenovation.com / chaparenovation@gmail.com</p>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </footer>
   );
 }
@@ -879,32 +988,47 @@ function FloatingCTA({ t }) {
   const [showLabel, setShowLabel] = useState(false);
 
   return (
-    <div className="fixed bottom-8 right-6 z-[999] flex items-center gap-3">
-      <AnimatePresence>
-        {showLabel && (
-          <motion.div
-            initial={{ opacity: 0, x: 20 }}
-            animate={{ opacity: 1, x: 0 }}
-            exit={{ opacity: 0, x: 20 }}
-            className="bg-obsidian-900 border border-gold-500/20 px-4 py-2 hidden sm:block"
-          >
-            <p className="font-mono text-[10px] tracking-widest text-gold-500 uppercase whitespace-nowrap">{t.cta_call}</p>
-          </motion.div>
-        )}
-      </AnimatePresence>
-
+    <div className="fixed bottom-8 right-6 z-[999] flex flex-col items-end gap-3">
       <a
-        id="floating-call-btn"
-        href="tel:+33667666664"
-        aria-label={t.cta_call}
-        className="floating-cta"
-        onMouseEnter={() => setShowLabel(true)}
-        onMouseLeave={() => setShowLabel(false)}
+        href="https://wa.me/33667666664"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={t.cta_whatsapp}
+        title={t.cta_whatsapp}
+        className="fixed bottom-28 right-10 z-[1000] w-12 h-12 rounded-full bg-green-600 hover:bg-green-500 text-white flex items-center justify-center shadow-lg transition-transform hover:scale-105"
       >
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#080808" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.63 3.34a2 2 0 0 1 1.72-2.18l3-.27a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21 15.92z" />
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.85 11.85 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.88 9.88 0 0 1-1.52-5.26c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.91-9.88 9.91zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
         </svg>
       </a>
+
+      <div className="flex items-center gap-3">
+        <AnimatePresence>
+          {showLabel && (
+            <motion.div
+              initial={{ opacity: 0, x: 20 }}
+              animate={{ opacity: 1, x: 0 }}
+              exit={{ opacity: 0, x: 20 }}
+              className="bg-obsidian-900 border border-gold-500/20 px-4 py-2 hidden sm:block"
+            >
+              <p className="font-mono text-[10px] tracking-widest text-gold-500 uppercase whitespace-nowrap">{t.cta_call}</p>
+            </motion.div>
+          )}
+        </AnimatePresence>
+
+        <a
+          id="floating-call-btn"
+          href="tel:+33667666664"
+          aria-label={t.cta_call}
+          className="floating-cta"
+          onMouseEnter={() => setShowLabel(true)}
+          onMouseLeave={() => setShowLabel(false)}
+        >
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#080808" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.63 3.34a2 2 0 0 1 1.72-2.18l3-.27a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21 15.92z" />
+          </svg>
+        </a>
+      </div>
     </div>
   );
 }
@@ -925,6 +1049,7 @@ export default function App() {
         <Services t={t} />
         <Expertise t={t} />
         <Gallery t={t} />
+        <Testimonials t={t} />
         <Contact t={t} />
       </main>
       <Footer t={t} />

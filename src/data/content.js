@@ -105,8 +105,32 @@ export const content = {
     footer: {
       tagline: "L'excellence familiale à Paris depuis 2004.",
       rights: '© 2026 CHAPA RÉNOVATION · Tous droits réservés · 12 rue des moines, 78000 Versailles · SIRET 10334410700018',
+      legal_btn: 'Mentions légales',
+    },
+    testimonials: {
+      label: '// Témoignages',
+      title: 'Ils Nous Ont Fait Confiance',
+      items: [
+        {
+          quote: 'Rénovation complète de notre appartement à Paris 11e : finitions impeccables, respect des délais et devis clair dès le départ.',
+          author: 'Claire M.',
+          location: 'Paris 11e · Appartement 75 m²',
+        },
+        {
+          quote: 'Équipe familiale sérieuse et réactive. Salle de bain et électricité refaites à neuf aux normes NF C 15-100 sans mauvaise surprise.',
+          author: 'Marc & Sophie L.',
+          location: 'Versailles · Rénovation SdB & Élec',
+        },
+        {
+          quote: 'Travail soigné sur le parquet, la peinture et la cuisine. Chantier laissé propre chaque soir, je recommande vivement.',
+          author: 'Julien D.',
+          location: 'Neuilly-sur-Seine · 90 m²',
+        },
+      ],
     },
     cta_call: 'Appeler maintenant',
+    cta_whatsapp: 'WhatsApp Direct',
+    cta_form_whatsapp: 'Envoyer via WhatsApp',
   },
 
   en: {
@@ -211,8 +235,32 @@ export const content = {
     footer: {
       tagline: 'Family artisanal excellence in Paris since 2004.',
       rights: '© 2026 CHAPA RÉNOVATION · All rights reserved · 12 rue des moines, 78000 Versailles · SIRET 10334410700018',
+      legal_btn: 'Legal Notice',
+    },
+    testimonials: {
+      label: '// Testimonials',
+      title: 'Trusted by Homeowners',
+      items: [
+        {
+          quote: 'Complete renovation of our Paris 11th apartment: flawless finishes, on-time delivery, and a transparent quote from day one.',
+          author: 'Claire M.',
+          location: 'Paris 11th · 75 m² Apartment',
+        },
+        {
+          quote: 'Reliable family team. Bathroom and electrical panel upgraded to NF C 15-100 standards with zero surprises.',
+          author: 'Marc & Sophie L.',
+          location: 'Versailles · Bathroom & Electrical',
+        },
+        {
+          quote: 'Meticulous work on flooring, painting, and kitchen tiling. Clean site every evening — highly recommended.',
+          author: 'Julien D.',
+          location: 'Neuilly-sur-Seine · 90 m²',
+        },
+      ],
     },
     cta_call: 'Call now',
+    cta_whatsapp: 'WhatsApp Direct',
+    cta_form_whatsapp: 'Send via WhatsApp',
   },
 
   es: {
@@ -317,7 +365,31 @@ export const content = {
     footer: {
       tagline: 'Excelencia familiar en París desde 2004.',
       rights: '© 2026 CHAPA RÉNOVATION · Todos los derechos reservados · 12 rue des moines, 78000 Versailles · SIRET 10334410700018',
+      legal_btn: 'Aviso legal',
+    },
+    testimonials: {
+      label: '// Testimonios',
+      title: 'Clientes que Confían en Nosotros',
+      items: [
+        {
+          quote: 'Reforma integral de nuestro piso en París 11: acabados impecables, cumplimiento de plazos y presupuesto claro desde el inicio.',
+          author: 'Claire M.',
+          location: 'París 11 · Piso 75 m²',
+        },
+        {
+          quote: 'Equipo familiar serio y muy resolutivo. Baño y cuadro eléctrico renovados bajo normativa NF C 15-100 sin sorpresas.',
+          author: 'Marc & Sophie L.',
+          location: 'Versalles · Baño y Electricidad',
+        },
+        {
+          quote: 'Trabajo muy cuidado en suelos, pintura y cocina. Obra limpia cada día, 100% recomendables.',
+          author: 'Julien D.',
+          location: 'Neuilly-sur-Seine · 90 m²',
+        },
+      ],
     },
     cta_call: 'Llamar ahora',
+    cta_whatsapp: 'WhatsApp Directo',
+    cta_form_whatsapp: 'Enviar por WhatsApp',
   },
 };
