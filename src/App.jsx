@@ -243,12 +243,27 @@ function Hero({ t }) {
               {t.hero.subtitle}
             </motion.p>
 
-            <motion.div variants={fadeUp} custom={3} className="flex flex-col sm:flex-row gap-4">
+            <motion.div variants={fadeUp} custom={3} className="flex flex-col sm:flex-row flex-wrap gap-4">
               <a href="#contact" id="hero-cta-primary" className="btn-gold">
                 <span>{t.hero.cta_primary}</span>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="flex-shrink-0">
                   <path d="M5 12h14M12 5l7 7-7 7" />
                 </svg>
+              </a>
+              <a
+                href="https://calendar.app.google/ZZNgfVqYyGnVGyiMA"
+                target="_blank"
+                rel="noopener noreferrer"
+                id="hero-cta-book"
+                className="btn-outline border-gold-500/50 text-gold-400 hover:bg-gold-500/10"
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="flex-shrink-0">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+                <span>{t.cta_book}</span>
               </a>
               <a href="#galerie" id="hero-cta-secondary" className="btn-outline">
                 <span>{t.hero.cta_secondary}</span>
@@ -888,6 +903,26 @@ function Contact({ t }) {
                 </motion.div>
               ))}
             </div>
+
+            {/* Google Calendar Booking Card */}
+            <motion.div variants={fadeUp} custom={3} className="mt-6 p-5 border border-gold-500/30 bg-gold-500/5">
+              <p className="font-mono text-[9px] tracking-[0.25em] text-gold-500 uppercase mb-2">{t.cta_book_sub}</p>
+              <a
+                href="https://calendar.app.google/ZZNgfVqYyGnVGyiMA"
+                target="_blank"
+                rel="noopener noreferrer"
+                id="contact-book-btn"
+                className="btn-gold w-full justify-center py-3.5 text-xs"
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="flex-shrink-0">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+                <span>{t.cta_book}</span>
+              </a>
+            </motion.div>
 
             {/* RGE Badges */}
             <motion.div variants={fadeUp} custom={4} className="mt-6 p-4 border border-gold-500/10">

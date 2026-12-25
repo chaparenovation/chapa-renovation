@@ -131,6 +131,8 @@ export const content = {
     cta_call: 'Appeler maintenant',
     cta_whatsapp: 'WhatsApp Direct',
     cta_form_whatsapp: 'Envoyer via WhatsApp',
+    cta_book: 'Prendre Rendez-vous',
+    cta_book_sub: 'Visite technique gratuite · Lun–Ven 10h–19h',
   },
 
   en: {
@@ -261,6 +263,8 @@ export const content = {
     cta_call: 'Call now',
     cta_whatsapp: 'WhatsApp Direct',
     cta_form_whatsapp: 'Send via WhatsApp',
+    cta_book: 'Book a Site Visit',
+    cta_book_sub: 'Free estimate visit · Mon–Fri 10am–7pm',
   },
 
   es: {
@@ -391,5 +395,7 @@ export const content = {
     cta_call: 'Llamar ahora',
     cta_whatsapp: 'WhatsApp Directo',
     cta_form_whatsapp: 'Enviar por WhatsApp',
+    cta_book: 'Reservar Cita Gratuita',
+    cta_book_sub: 'Visita técnica · Lun–Vie 10:00–19:00',
   },
 };
